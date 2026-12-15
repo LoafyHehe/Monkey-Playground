@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Monkey Playground</string>
+    <string name="version_label">V1.0.0</string>
+    <string name="menu_sandbox">SANDBOX</string>
+    <string name="menu_worlds">WORLDS</string>
+    <string name="menu_store">STORE</string>
+    <string name="menu_editor">EDITOR</string>
+    <string name="menu_avatar">AVATAR</string>
+    <string name="latest_activities">LATEST ACTIVITIES</string>
+    <string name="recent_worlds">RECENT WORLDS</string>
+    <string name="clear_everything">CLEAR EVERYTHING</string>
+    <string name="clear_living">CLEAR LIVING</string>
+    <string name="search_hint">SEARCH OBJECTS...</string>
+</resources>

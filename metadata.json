@@ -1,0 +1,6 @@
+{
+  "name": "Monkey Playground",
+  "description": "2D physics sandbox with ragdoll monkeys and interactive props.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
